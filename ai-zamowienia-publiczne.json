@@ -12,10 +12,10 @@
         "od": "2026-05-12",
         "do": "2026-11-27"
     },
-    "aktualizacja": "2026-11-29",
+    "aktualizacja": "2026-11-30",
     "liczby": {
-        "ogloszen_przeanalizowanych": 4646,
-        "ogloszen_sklasyfikowanych": 4646,
+        "ogloszen_przeanalizowanych": 4649,
+        "ogloszen_sklasyfikowanych": 4649,
         "ogloszen_dotyczacych_ai": 288,
         "udzial_ai_proc": 6.2,
         "ogloszen_sektor_publiczny": 115,
