@@ -10,23 +10,23 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-11-27"
+        "do": "2026-12-01"
     },
-    "aktualizacja": "2026-12-01",
+    "aktualizacja": "2026-12-02",
     "liczby": {
-        "ogloszen_przeanalizowanych": 4692,
-        "ogloszen_sklasyfikowanych": 4692,
-        "ogloszen_dotyczacych_ai": 288,
+        "ogloszen_przeanalizowanych": 4729,
+        "ogloszen_sklasyfikowanych": 4729,
+        "ogloszen_dotyczacych_ai": 290,
         "udzial_ai_proc": 6.1,
         "ogloszen_sektor_publiczny": 115,
-        "roznych_zamawiajacych": 199
+        "roznych_zamawiajacych": 201
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 147,
-            "zamawiajacych": 91
+            "ogloszen": 149,
+            "zamawiajacych": 93
         },
         {
             "kod": "uczelnia_nauka",
@@ -65,16 +65,16 @@
             "zamawiajacych": 4
         },
         {
-            "kod": "inne",
-            "nazwa": "Pozostałe",
-            "ogloszen": 4,
-            "zamawiajacych": 4
-        },
-        {
             "kod": "oswiata",
             "nazwa": "Oświata",
             "ogloszen": 4,
             "zamawiajacych": 3
+        },
+        {
+            "kod": "inne",
+            "nazwa": "Pozostałe",
+            "ogloszen": 4,
+            "zamawiajacych": 4
         },
         {
             "kod": "spolka_komunalna",
@@ -92,7 +92,7 @@
         {
             "kod": "badania_rd",
             "nazwa": "Badania i rozwój",
-            "ogloszen": 57
+            "ogloszen": 58
         },
         {
             "kod": "szkolenie",
@@ -117,7 +117,7 @@
         {
             "kod": "inne",
             "nazwa": "Pozostałe",
-            "ogloszen": 3
+            "ogloszen": 4
         }
     ],
     "tygodniowo": [
@@ -236,6 +236,10 @@
         {
             "tydzien_od": "2026-11-23",
             "ogloszen": 13
+        },
+        {
+            "tydzien_od": "2026-12-01",
+            "ogloszen": 2
         }
     ],
     "slowniki": {
