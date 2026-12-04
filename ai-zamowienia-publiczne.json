@@ -10,23 +10,23 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-02"
+        "do": "2026-12-03"
     },
-    "aktualizacja": "2026-12-03",
+    "aktualizacja": "2026-12-04",
     "liczby": {
-        "ogloszen_przeanalizowanych": 4758,
-        "ogloszen_sklasyfikowanych": 4758,
-        "ogloszen_dotyczacych_ai": 293,
+        "ogloszen_przeanalizowanych": 4796,
+        "ogloszen_sklasyfikowanych": 4796,
+        "ogloszen_dotyczacych_ai": 296,
         "udzial_ai_proc": 6.2,
         "ogloszen_sektor_publiczny": 116,
-        "roznych_zamawiajacych": 203
+        "roznych_zamawiajacych": 205
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 151,
-            "zamawiajacych": 94
+            "ogloszen": 153,
+            "zamawiajacych": 96
         },
         {
             "kod": "uczelnia_nauka",
@@ -65,16 +65,16 @@
             "zamawiajacych": 4
         },
         {
+            "kod": "inne",
+            "nazwa": "Pozostałe",
+            "ogloszen": 5,
+            "zamawiajacych": 5
+        },
+        {
             "kod": "oswiata",
             "nazwa": "Oświata",
             "ogloszen": 4,
             "zamawiajacych": 3
-        },
-        {
-            "kod": "inne",
-            "nazwa": "Pozostałe",
-            "ogloszen": 4,
-            "zamawiajacych": 4
         },
         {
             "kod": "spolka_komunalna",
@@ -87,7 +87,7 @@
         {
             "kod": "wdrozenie_ai",
             "nazwa": "Wdrożenie systemu AI",
-            "ogloszen": 102
+            "ogloszen": 104
         },
         {
             "kod": "badania_rd",
@@ -102,7 +102,7 @@
         {
             "kod": "sprzet_it",
             "nazwa": "Sprzęt (serwery, GPU, stacje)",
-            "ogloszen": 42
+            "ogloszen": 43
         },
         {
             "kod": "oprogramowanie",
@@ -239,7 +239,7 @@
         },
         {
             "tydzien_od": "2026-12-01",
-            "ogloszen": 5
+            "ogloszen": 8
         }
     ],
     "slowniki": {
