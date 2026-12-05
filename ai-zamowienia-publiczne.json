@@ -12,12 +12,12 @@
         "od": "2026-05-12",
         "do": "2026-12-03"
     },
-    "aktualizacja": "2026-12-04",
+    "aktualizacja": "2026-12-05",
     "liczby": {
-        "ogloszen_przeanalizowanych": 4796,
-        "ogloszen_sklasyfikowanych": 4796,
+        "ogloszen_przeanalizowanych": 4842,
+        "ogloszen_sklasyfikowanych": 4842,
         "ogloszen_dotyczacych_ai": 296,
-        "udzial_ai_proc": 6.2,
+        "udzial_ai_proc": 6.1,
         "ogloszen_sektor_publiczny": 116,
         "roznych_zamawiajacych": 205
     },
