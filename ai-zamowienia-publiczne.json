@@ -10,23 +10,23 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-03"
+        "do": "2026-12-07"
     },
-    "aktualizacja": "2026-12-07",
+    "aktualizacja": "2026-12-08",
     "liczby": {
-        "ogloszen_przeanalizowanych": 4845,
-        "ogloszen_sklasyfikowanych": 4845,
-        "ogloszen_dotyczacych_ai": 296,
+        "ogloszen_przeanalizowanych": 4881,
+        "ogloszen_sklasyfikowanych": 4881,
+        "ogloszen_dotyczacych_ai": 299,
         "udzial_ai_proc": 6.1,
         "ogloszen_sektor_publiczny": 116,
-        "roznych_zamawiajacych": 205
+        "roznych_zamawiajacych": 206
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 153,
-            "zamawiajacych": 96
+            "ogloszen": 156,
+            "zamawiajacych": 97
         },
         {
             "kod": "uczelnia_nauka",
@@ -92,7 +92,7 @@
         {
             "kod": "badania_rd",
             "nazwa": "Badania i rozwój",
-            "ogloszen": 60
+            "ogloszen": 62
         },
         {
             "kod": "szkolenie",
@@ -102,7 +102,7 @@
         {
             "kod": "sprzet_it",
             "nazwa": "Sprzęt (serwery, GPU, stacje)",
-            "ogloszen": 43
+            "ogloszen": 44
         },
         {
             "kod": "oprogramowanie",
@@ -240,6 +240,10 @@
         {
             "tydzien_od": "2026-12-01",
             "ogloszen": 8
+        },
+        {
+            "tydzien_od": "2026-12-07",
+            "ogloszen": 3
         }
     ],
     "slowniki": {
