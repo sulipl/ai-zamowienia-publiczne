@@ -10,23 +10,23 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-07"
+        "do": "2026-12-08"
     },
-    "aktualizacja": "2026-12-08",
+    "aktualizacja": "2026-12-09",
     "liczby": {
-        "ogloszen_przeanalizowanych": 4881,
-        "ogloszen_sklasyfikowanych": 4881,
-        "ogloszen_dotyczacych_ai": 299,
+        "ogloszen_przeanalizowanych": 4915,
+        "ogloszen_sklasyfikowanych": 4915,
+        "ogloszen_dotyczacych_ai": 302,
         "udzial_ai_proc": 6.1,
         "ogloszen_sektor_publiczny": 116,
-        "roznych_zamawiajacych": 206
+        "roznych_zamawiajacych": 207
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 156,
-            "zamawiajacych": 97
+            "ogloszen": 159,
+            "zamawiajacych": 98
         },
         {
             "kod": "uczelnia_nauka",
@@ -59,16 +59,16 @@
             "zamawiajacych": 11
         },
         {
-            "kod": "sluzby_wojsko",
-            "nazwa": "Służby i wojsko",
-            "ogloszen": 5,
-            "zamawiajacych": 4
-        },
-        {
             "kod": "inne",
             "nazwa": "Pozostałe",
             "ogloszen": 5,
             "zamawiajacych": 5
+        },
+        {
+            "kod": "sluzby_wojsko",
+            "nazwa": "Służby i wojsko",
+            "ogloszen": 5,
+            "zamawiajacych": 4
         },
         {
             "kod": "oswiata",
@@ -87,7 +87,7 @@
         {
             "kod": "wdrozenie_ai",
             "nazwa": "Wdrożenie systemu AI",
-            "ogloszen": 104
+            "ogloszen": 106
         },
         {
             "kod": "badania_rd",
@@ -102,7 +102,7 @@
         {
             "kod": "sprzet_it",
             "nazwa": "Sprzęt (serwery, GPU, stacje)",
-            "ogloszen": 44
+            "ogloszen": 45
         },
         {
             "kod": "oprogramowanie",
@@ -243,7 +243,7 @@
         },
         {
             "tydzien_od": "2026-12-07",
-            "ogloszen": 3
+            "ogloszen": 6
         }
     ],
     "slowniki": {
