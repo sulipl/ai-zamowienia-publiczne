@@ -10,23 +10,23 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-09"
+        "do": "2026-12-10"
     },
-    "aktualizacja": "2026-12-10",
+    "aktualizacja": "2026-12-11",
     "liczby": {
-        "ogloszen_przeanalizowanych": 4955,
-        "ogloszen_sklasyfikowanych": 4955,
-        "ogloszen_dotyczacych_ai": 309,
+        "ogloszen_przeanalizowanych": 4978,
+        "ogloszen_sklasyfikowanych": 4978,
+        "ogloszen_dotyczacych_ai": 311,
         "udzial_ai_proc": 6.2,
         "ogloszen_sektor_publiczny": 117,
-        "roznych_zamawiajacych": 209
+        "roznych_zamawiajacych": 211
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 165,
-            "zamawiajacych": 99
+            "ogloszen": 167,
+            "zamawiajacych": 101
         },
         {
             "kod": "uczelnia_nauka",
@@ -59,16 +59,16 @@
             "zamawiajacych": 11
         },
         {
-            "kod": "inne",
-            "nazwa": "Pozostałe",
-            "ogloszen": 5,
-            "zamawiajacych": 5
-        },
-        {
             "kod": "sluzby_wojsko",
             "nazwa": "Służby i wojsko",
             "ogloszen": 5,
             "zamawiajacych": 4
+        },
+        {
+            "kod": "inne",
+            "nazwa": "Pozostałe",
+            "ogloszen": 5,
+            "zamawiajacych": 5
         },
         {
             "kod": "oswiata",
@@ -87,12 +87,12 @@
         {
             "kod": "wdrozenie_ai",
             "nazwa": "Wdrożenie systemu AI",
-            "ogloszen": 110
+            "ogloszen": 111
         },
         {
             "kod": "badania_rd",
             "nazwa": "Badania i rozwój",
-            "ogloszen": 64
+            "ogloszen": 65
         },
         {
             "kod": "szkolenie",
@@ -243,7 +243,7 @@
         },
         {
             "tydzien_od": "2026-12-07",
-            "ogloszen": 13
+            "ogloszen": 15
         }
     ],
     "slowniki": {
