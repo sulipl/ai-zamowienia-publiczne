@@ -10,23 +10,23 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-11"
+        "do": "2026-12-12"
     },
-    "aktualizacja": "2026-12-12",
+    "aktualizacja": "2026-12-13",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5026,
-        "ogloszen_sklasyfikowanych": 5026,
-        "ogloszen_dotyczacych_ai": 313,
+        "ogloszen_przeanalizowanych": 5033,
+        "ogloszen_sklasyfikowanych": 5033,
+        "ogloszen_dotyczacych_ai": 314,
         "udzial_ai_proc": 6.2,
         "ogloszen_sektor_publiczny": 117,
-        "roznych_zamawiajacych": 213
+        "roznych_zamawiajacych": 214
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 169,
-            "zamawiajacych": 103
+            "ogloszen": 170,
+            "zamawiajacych": 104
         },
         {
             "kod": "uczelnia_nauka",
@@ -112,7 +112,7 @@
         {
             "kod": "uslugi_it",
             "nazwa": "Usługi IT bez AI",
-            "ogloszen": 11
+            "ogloszen": 12
         },
         {
             "kod": "inne",
@@ -243,7 +243,7 @@
         },
         {
             "tydzien_od": "2026-12-07",
-            "ogloszen": 17
+            "ogloszen": 18
         }
     ],
     "slowniki": {
