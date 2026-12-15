@@ -10,29 +10,29 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-13"
+        "do": "2026-12-14"
     },
-    "aktualizacja": "2026-12-14",
+    "aktualizacja": "2026-12-15",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5035,
-        "ogloszen_sklasyfikowanych": 5035,
-        "ogloszen_dotyczacych_ai": 315,
+        "ogloszen_przeanalizowanych": 5063,
+        "ogloszen_sklasyfikowanych": 5063,
+        "ogloszen_dotyczacych_ai": 319,
         "udzial_ai_proc": 6.3,
-        "ogloszen_sektor_publiczny": 117,
-        "roznych_zamawiajacych": 215
+        "ogloszen_sektor_publiczny": 118,
+        "roznych_zamawiajacych": 219
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 171,
-            "zamawiajacych": 105
+            "ogloszen": 174,
+            "zamawiajacych": 108
         },
         {
             "kod": "uczelnia_nauka",
             "nazwa": "Uczelnie i instytuty",
-            "ogloszen": 60,
-            "zamawiajacych": 47
+            "ogloszen": 61,
+            "zamawiajacych": 48
         },
         {
             "kod": "ngo",
@@ -87,17 +87,17 @@
         {
             "kod": "wdrozenie_ai",
             "nazwa": "Wdrożenie systemu AI",
-            "ogloszen": 111
+            "ogloszen": 112
         },
         {
             "kod": "badania_rd",
             "nazwa": "Badania i rozwój",
-            "ogloszen": 67
+            "ogloszen": 69
         },
         {
             "kod": "szkolenie",
             "nazwa": "Szkolenia",
-            "ogloszen": 57
+            "ogloszen": 58
         },
         {
             "kod": "sprzet_it",
@@ -244,6 +244,10 @@
         {
             "tydzien_od": "2026-12-07",
             "ogloszen": 19
+        },
+        {
+            "tydzien_od": "2026-12-14",
+            "ogloszen": 4
         }
     ],
     "slowniki": {
