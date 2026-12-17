@@ -10,28 +10,28 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-15"
+        "do": "2026-12-16"
     },
-    "aktualizacja": "2026-12-16",
+    "aktualizacja": "2026-12-17",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5105,
-        "ogloszen_sklasyfikowanych": 5105,
-        "ogloszen_dotyczacych_ai": 323,
-        "udzial_ai_proc": 6.3,
-        "ogloszen_sektor_publiczny": 118,
-        "roznych_zamawiajacych": 221
+        "ogloszen_przeanalizowanych": 5139,
+        "ogloszen_sklasyfikowanych": 5139,
+        "ogloszen_dotyczacych_ai": 327,
+        "udzial_ai_proc": 6.4,
+        "ogloszen_sektor_publiczny": 119,
+        "roznych_zamawiajacych": 223
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 178,
-            "zamawiajacych": 110
+            "ogloszen": 181,
+            "zamawiajacych": 112
         },
         {
             "kod": "uczelnia_nauka",
             "nazwa": "Uczelnie i instytuty",
-            "ogloszen": 61,
+            "ogloszen": 62,
             "zamawiajacych": 48
         },
         {
@@ -92,7 +92,7 @@
         {
             "kod": "badania_rd",
             "nazwa": "Badania i rozwój",
-            "ogloszen": 70
+            "ogloszen": 72
         },
         {
             "kod": "szkolenie",
@@ -107,7 +107,7 @@
         {
             "kod": "oprogramowanie",
             "nazwa": "Licencje i gotowe oprogramowanie",
-            "ogloszen": 18
+            "ogloszen": 20
         },
         {
             "kod": "uslugi_it",
@@ -247,7 +247,7 @@
         },
         {
             "tydzien_od": "2026-12-14",
-            "ogloszen": 8
+            "ogloszen": 12
         }
     ],
     "slowniki": {
