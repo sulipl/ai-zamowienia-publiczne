@@ -10,29 +10,29 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-17"
+        "do": "2026-12-18"
     },
-    "aktualizacja": "2026-12-18",
+    "aktualizacja": "2026-12-19",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5167,
-        "ogloszen_sklasyfikowanych": 5167,
-        "ogloszen_dotyczacych_ai": 329,
+        "ogloszen_przeanalizowanych": 5209,
+        "ogloszen_sklasyfikowanych": 5209,
+        "ogloszen_dotyczacych_ai": 335,
         "udzial_ai_proc": 6.4,
-        "ogloszen_sektor_publiczny": 119,
-        "roznych_zamawiajacych": 225
+        "ogloszen_sektor_publiczny": 120,
+        "roznych_zamawiajacych": 230
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 183,
-            "zamawiajacych": 114
+            "ogloszen": 188,
+            "zamawiajacych": 118
         },
         {
             "kod": "uczelnia_nauka",
             "nazwa": "Uczelnie i instytuty",
-            "ogloszen": 62,
-            "zamawiajacych": 48
+            "ogloszen": 63,
+            "zamawiajacych": 49
         },
         {
             "kod": "ngo",
@@ -87,7 +87,7 @@
         {
             "kod": "wdrozenie_ai",
             "nazwa": "Wdrożenie systemu AI",
-            "ogloszen": 116
+            "ogloszen": 119
         },
         {
             "kod": "badania_rd",
@@ -97,17 +97,17 @@
         {
             "kod": "szkolenie",
             "nazwa": "Szkolenia",
-            "ogloszen": 58
+            "ogloszen": 59
         },
         {
             "kod": "sprzet_it",
             "nazwa": "Sprzęt (serwery, GPU, stacje)",
-            "ogloszen": 45
+            "ogloszen": 46
         },
         {
             "kod": "oprogramowanie",
             "nazwa": "Licencje i gotowe oprogramowanie",
-            "ogloszen": 20
+            "ogloszen": 21
         },
         {
             "kod": "uslugi_it",
@@ -247,7 +247,7 @@
         },
         {
             "tydzien_od": "2026-12-14",
-            "ogloszen": 14
+            "ogloszen": 20
         }
     ],
     "slowniki": {
