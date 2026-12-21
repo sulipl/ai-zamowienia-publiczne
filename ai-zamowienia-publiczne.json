@@ -10,13 +10,13 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-18"
+        "do": "2026-12-20"
     },
-    "aktualizacja": "2026-12-20",
+    "aktualizacja": "2026-12-21",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5215,
-        "ogloszen_sklasyfikowanych": 5215,
-        "ogloszen_dotyczacych_ai": 335,
+        "ogloszen_przeanalizowanych": 5218,
+        "ogloszen_sklasyfikowanych": 5218,
+        "ogloszen_dotyczacych_ai": 336,
         "udzial_ai_proc": 6.4,
         "ogloszen_sektor_publiczny": 120,
         "roznych_zamawiajacych": 230
@@ -25,7 +25,7 @@
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 188,
+            "ogloszen": 189,
             "zamawiajacych": 118
         },
         {
@@ -87,7 +87,7 @@
         {
             "kod": "wdrozenie_ai",
             "nazwa": "Wdrożenie systemu AI",
-            "ogloszen": 119
+            "ogloszen": 120
         },
         {
             "kod": "badania_rd",
@@ -247,7 +247,7 @@
         },
         {
             "tydzien_od": "2026-12-14",
-            "ogloszen": 20
+            "ogloszen": 21
         }
     ],
     "slowniki": {
