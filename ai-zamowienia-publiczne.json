@@ -10,29 +10,29 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-20"
+        "do": "2026-12-21"
     },
-    "aktualizacja": "2026-12-21",
+    "aktualizacja": "2026-12-22",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5218,
-        "ogloszen_sklasyfikowanych": 5218,
-        "ogloszen_dotyczacych_ai": 336,
+        "ogloszen_przeanalizowanych": 5262,
+        "ogloszen_sklasyfikowanych": 5262,
+        "ogloszen_dotyczacych_ai": 338,
         "udzial_ai_proc": 6.4,
-        "ogloszen_sektor_publiczny": 120,
-        "roznych_zamawiajacych": 230
+        "ogloszen_sektor_publiczny": 121,
+        "roznych_zamawiajacych": 232
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 189,
-            "zamawiajacych": 118
+            "ogloszen": 190,
+            "zamawiajacych": 119
         },
         {
             "kod": "uczelnia_nauka",
             "nazwa": "Uczelnie i instytuty",
-            "ogloszen": 63,
-            "zamawiajacych": 49
+            "ogloszen": 64,
+            "zamawiajacych": 50
         },
         {
             "kod": "ngo",
@@ -97,7 +97,7 @@
         {
             "kod": "szkolenie",
             "nazwa": "Szkolenia",
-            "ogloszen": 59
+            "ogloszen": 61
         },
         {
             "kod": "sprzet_it",
@@ -248,6 +248,10 @@
         {
             "tydzien_od": "2026-12-14",
             "ogloszen": 21
+        },
+        {
+            "tydzien_od": "2026-12-21",
+            "ogloszen": 2
         }
     ],
     "slowniki": {
