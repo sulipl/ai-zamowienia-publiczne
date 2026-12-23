@@ -10,35 +10,35 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-21"
+        "do": "2026-12-23"
     },
-    "aktualizacja": "2026-12-22",
+    "aktualizacja": "2026-12-23",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5262,
-        "ogloszen_sklasyfikowanych": 5262,
-        "ogloszen_dotyczacych_ai": 338,
-        "udzial_ai_proc": 6.4,
-        "ogloszen_sektor_publiczny": 121,
-        "roznych_zamawiajacych": 232
+        "ogloszen_przeanalizowanych": 5304,
+        "ogloszen_sklasyfikowanych": 5304,
+        "ogloszen_dotyczacych_ai": 343,
+        "udzial_ai_proc": 6.5,
+        "ogloszen_sektor_publiczny": 123,
+        "roznych_zamawiajacych": 236
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 190,
-            "zamawiajacych": 119
+            "ogloszen": 192,
+            "zamawiajacych": 120
         },
         {
             "kod": "uczelnia_nauka",
             "nazwa": "Uczelnie i instytuty",
-            "ogloszen": 64,
-            "zamawiajacych": 50
+            "ogloszen": 65,
+            "zamawiajacych": 51
         },
         {
             "kod": "ngo",
             "nazwa": "Organizacje pozarządowe",
-            "ogloszen": 22,
-            "zamawiajacych": 11
+            "ogloszen": 23,
+            "zamawiajacych": 12
         },
         {
             "kod": "szpital_zdrowie",
@@ -59,12 +59,6 @@
             "zamawiajacych": 11
         },
         {
-            "kod": "sluzby_wojsko",
-            "nazwa": "Służby i wojsko",
-            "ogloszen": 5,
-            "zamawiajacych": 4
-        },
-        {
             "kod": "inne",
             "nazwa": "Pozostałe",
             "ogloszen": 5,
@@ -73,8 +67,14 @@
         {
             "kod": "oswiata",
             "nazwa": "Oświata",
-            "ogloszen": 4,
-            "zamawiajacych": 3
+            "ogloszen": 5,
+            "zamawiajacych": 4
+        },
+        {
+            "kod": "sluzby_wojsko",
+            "nazwa": "Służby i wojsko",
+            "ogloszen": 5,
+            "zamawiajacych": 4
         },
         {
             "kod": "spolka_komunalna",
@@ -87,7 +87,7 @@
         {
             "kod": "wdrozenie_ai",
             "nazwa": "Wdrożenie systemu AI",
-            "ogloszen": 120
+            "ogloszen": 122
         },
         {
             "kod": "badania_rd",
@@ -97,12 +97,12 @@
         {
             "kod": "szkolenie",
             "nazwa": "Szkolenia",
-            "ogloszen": 61
+            "ogloszen": 63
         },
         {
             "kod": "sprzet_it",
             "nazwa": "Sprzęt (serwery, GPU, stacje)",
-            "ogloszen": 46
+            "ogloszen": 47
         },
         {
             "kod": "oprogramowanie",
@@ -247,11 +247,11 @@
         },
         {
             "tydzien_od": "2026-12-14",
-            "ogloszen": 21
+            "ogloszen": 22
         },
         {
             "tydzien_od": "2026-12-21",
-            "ogloszen": 2
+            "ogloszen": 6
         }
     ],
     "slowniki": {
