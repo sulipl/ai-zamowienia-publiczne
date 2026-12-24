@@ -12,14 +12,14 @@
         "od": "2026-05-12",
         "do": "2026-12-23"
     },
-    "aktualizacja": "2026-12-23",
+    "aktualizacja": "2026-12-24",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5304,
-        "ogloszen_sklasyfikowanych": 5304,
-        "ogloszen_dotyczacych_ai": 343,
-        "udzial_ai_proc": 6.5,
-        "ogloszen_sektor_publiczny": 123,
-        "roznych_zamawiajacych": 236
+        "ogloszen_przeanalizowanych": 5345,
+        "ogloszen_sklasyfikowanych": 5345,
+        "ogloszen_dotyczacych_ai": 344,
+        "udzial_ai_proc": 6.4,
+        "ogloszen_sektor_publiczny": 124,
+        "roznych_zamawiajacych": 237
     },
     "wg_sektora": [
         {
@@ -55,8 +55,14 @@
         {
             "kod": "administracja_centralna",
             "nazwa": "Administracja centralna",
-            "ogloszen": 12,
-            "zamawiajacych": 11
+            "ogloszen": 13,
+            "zamawiajacych": 12
+        },
+        {
+            "kod": "sluzby_wojsko",
+            "nazwa": "Służby i wojsko",
+            "ogloszen": 5,
+            "zamawiajacych": 4
         },
         {
             "kod": "inne",
@@ -67,12 +73,6 @@
         {
             "kod": "oswiata",
             "nazwa": "Oświata",
-            "ogloszen": 5,
-            "zamawiajacych": 4
-        },
-        {
-            "kod": "sluzby_wojsko",
-            "nazwa": "Służby i wojsko",
             "ogloszen": 5,
             "zamawiajacych": 4
         },
@@ -97,7 +97,7 @@
         {
             "kod": "szkolenie",
             "nazwa": "Szkolenia",
-            "ogloszen": 63
+            "ogloszen": 64
         },
         {
             "kod": "sprzet_it",
@@ -251,7 +251,7 @@
         },
         {
             "tydzien_od": "2026-12-21",
-            "ogloszen": 6
+            "ogloszen": 7
         }
     ],
     "slowniki": {
