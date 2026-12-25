@@ -1,13 +1,13 @@
 # Kto w Polsce kupuje AI za publiczne pieniądze
 
 Otwarty zbiór danych o ogłoszeniach o zamówieniach w Polsce, których przedmiot dotyczy
-sztucznej inteligencji. Budowany codziennie, aktualizacja: **2026-12-24**.
+sztucznej inteligencji. Budowany codziennie, aktualizacja: **2026-12-25**.
 
 Okres objęty zbiorem: **2026-05-12 do 2026-12-23**.
 
 ## Główne liczby
 
-- Ogłoszeń przeanalizowanych (po filtrze słów-kluczy): **5345**
+- Ogłoszeń przeanalizowanych (po filtrze słów-kluczy): **5349**
 - Ogłoszeń, których przedmiot **naprawdę** dotyczy AI: **344** (6,4%)
 - Ogłoszonych przez podmioty publiczne: **124**
 - Różnych zamawiających: **237**
@@ -98,4 +98,4 @@ Dane pochodzą z jawnych rejestrów zamówień publicznych. Opracowanie udostęp
 **CC BY 4.0**.
 
 > redAi, *Monitor AI w polskich zamówieniach finansowanych ze środków publicznych*, dane za okres 2026-05-12 do 2026-12-23,
-> aktualizacja 2026-12-24. https://redai.pl/raport/kto-kupuje-ai-w-polsce
+> aktualizacja 2026-12-25. https://redai.pl/raport/kto-kupuje-ai-w-polsce
