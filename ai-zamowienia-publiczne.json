@@ -12,10 +12,10 @@
         "od": "2026-05-12",
         "do": "2026-12-23"
     },
-    "aktualizacja": "2026-12-25",
+    "aktualizacja": "2026-12-26",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5349,
-        "ogloszen_sklasyfikowanych": 5349,
+        "ogloszen_przeanalizowanych": 5352,
+        "ogloszen_sklasyfikowanych": 5352,
         "ogloszen_dotyczacych_ai": 344,
         "udzial_ai_proc": 6.4,
         "ogloszen_sektor_publiczny": 124,
@@ -59,12 +59,6 @@
             "zamawiajacych": 12
         },
         {
-            "kod": "sluzby_wojsko",
-            "nazwa": "Służby i wojsko",
-            "ogloszen": 5,
-            "zamawiajacych": 4
-        },
-        {
             "kod": "inne",
             "nazwa": "Pozostałe",
             "ogloszen": 5,
@@ -73,6 +67,12 @@
         {
             "kod": "oswiata",
             "nazwa": "Oświata",
+            "ogloszen": 5,
+            "zamawiajacych": 4
+        },
+        {
+            "kod": "sluzby_wojsko",
+            "nazwa": "Służby i wojsko",
             "ogloszen": 5,
             "zamawiajacych": 4
         },
