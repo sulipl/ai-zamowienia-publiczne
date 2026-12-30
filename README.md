@@ -1,16 +1,16 @@
 # Kto w Polsce kupuje AI za publiczne pieniądze
 
 Otwarty zbiór danych o ogłoszeniach o zamówieniach w Polsce, których przedmiot dotyczy
-sztucznej inteligencji. Budowany codziennie, aktualizacja: **2026-12-29**.
+sztucznej inteligencji. Budowany codziennie, aktualizacja: **2026-12-30**.
 
-Okres objęty zbiorem: **2026-05-12 do 2026-12-23**.
+Okres objęty zbiorem: **2026-05-12 do 2026-12-29**.
 
 ## Główne liczby
 
-- Ogłoszeń przeanalizowanych (po filtrze słów-kluczy): **5386**
-- Ogłoszeń, których przedmiot **naprawdę** dotyczy AI: **344** (6,4%)
-- Ogłoszonych przez podmioty publiczne: **124**
-- Różnych zamawiających: **237**
+- Ogłoszeń przeanalizowanych (po filtrze słów-kluczy): **5415**
+- Ogłoszeń, których przedmiot **naprawdę** dotyczy AI: **347** (6,4%)
+- Ogłoszonych przez podmioty publiczne: **127**
+- Różnych zamawiających: **240**
 
 Pierwszy wniosek jest ostrzeżeniem: surowe wyszukiwanie po frazie „sztuczna inteligencja"
 zawyża rynek kilkukrotnie. Większość trafień to zbiegi słów, nie zakupy AI.
@@ -20,8 +20,8 @@ zawyża rynek kilkukrotnie. Większość trafień to zbiegi słów, nie zakupy A
 | Rejestr | Co zawiera | Ogłoszeń o AI |
 |---|---|---:|
 | [Baza Konkurencyjności](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/) | ogłoszenia o zamówieniach w projektach współfinansowanych z funduszy europejskich | 258 |
-| [TED (Tenders Electronic Daily)](https://ted.europa.eu/) | unijny dziennik zamówień publicznych, polska część | 52 |
-| [eZamówienia](https://ezamowienia.gov.pl/) | krajowa platforma zamówień publicznych | 34 |
+| [TED (Tenders Electronic Daily)](https://ted.europa.eu/) | unijny dziennik zamówień publicznych, polska część | 54 |
+| [eZamówienia](https://ezamowienia.gov.pl/) | krajowa platforma zamówień publicznych | 35 |
 
 Największa część zbioru pochodzi z Bazy Konkurencyjności, gdzie ogłoszenia publikują beneficjenci
 projektów unijnych, w tym firmy prywatne i fundacje. Nie jest to więc wyłącznie obraz przetargów
@@ -33,15 +33,15 @@ pisze nieściśle.
 
 | Sektor | Ogłoszeń | Udział | Zamawiających |
 |---|---:|---:|---:|
-| Firmy prywatne | 192 | 55,8% | 120 |
-| Uczelnie i instytuty | 65 | 18,9% | 51 |
-| Organizacje pozarządowe | 23 | 6,7% | 12 |
+| Firmy prywatne | 192 | 55,3% | 120 |
+| Uczelnie i instytuty | 68 | 19,6% | 54 |
+| Organizacje pozarządowe | 23 | 6,6% | 12 |
 | Ochrona zdrowia | 20 | 5,8% | 16 |
-| Samorząd | 15 | 4,4% | 13 |
-| Administracja centralna | 13 | 3,8% | 12 |
-| Służby i wojsko | 5 | 1,5% | 4 |
-| Pozostałe | 5 | 1,5% | 5 |
-| Oświata | 5 | 1,5% | 4 |
+| Samorząd | 15 | 4,3% | 13 |
+| Administracja centralna | 13 | 3,7% | 12 |
+| Służby i wojsko | 5 | 1,4% | 4 |
+| Pozostałe | 5 | 1,4% | 5 |
+| Oświata | 5 | 1,4% | 4 |
 | Spółki komunalne | 1 | 0,3% | 1 |
 
 ## Co kupują
@@ -50,11 +50,11 @@ pisze nieściśle.
 |---|---:|
 | Wdrożenie systemu AI | 122 |
 | Badania i rozwój | 73 |
-| Szkolenia | 64 |
-| Sprzęt (serwery, GPU, stacje) | 47 |
+| Szkolenia | 65 |
+| Sprzęt (serwery, GPU, stacje) | 48 |
 | Licencje i gotowe oprogramowanie | 21 |
 | Usługi IT bez AI | 12 |
-| Pozostałe | 5 |
+| Pozostałe | 6 |
 
 ## Pliki
 
@@ -97,5 +97,5 @@ Klasyfikacja modelem językowym ma niezerowy błąd; kolumna `dotyczy_ai` jest o
 Dane pochodzą z jawnych rejestrów zamówień publicznych. Opracowanie udostępniamy na licencji
 **CC BY 4.0**.
 
-> redAi, *Monitor AI w polskich zamówieniach finansowanych ze środków publicznych*, dane za okres 2026-05-12 do 2026-12-23,
-> aktualizacja 2026-12-29. https://redai.pl/raport/kto-kupuje-ai-w-polsce
+> redAi, *Monitor AI w polskich zamówieniach finansowanych ze środków publicznych*, dane za okres 2026-05-12 do 2026-12-29,
+> aktualizacja 2026-12-30. https://redai.pl/raport/kto-kupuje-ai-w-polsce
