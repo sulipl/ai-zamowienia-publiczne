@@ -10,16 +10,16 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-29"
+        "do": "2026-12-30"
     },
-    "aktualizacja": "2026-12-30",
+    "aktualizacja": "2026-12-31",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5415,
-        "ogloszen_sklasyfikowanych": 5415,
-        "ogloszen_dotyczacych_ai": 347,
+        "ogloszen_przeanalizowanych": 5439,
+        "ogloszen_sklasyfikowanych": 5439,
+        "ogloszen_dotyczacych_ai": 349,
         "udzial_ai_proc": 6.4,
-        "ogloszen_sektor_publiczny": 127,
-        "roznych_zamawiajacych": 240
+        "ogloszen_sektor_publiczny": 129,
+        "roznych_zamawiajacych": 242
     },
     "wg_sektora": [
         {
@@ -31,8 +31,8 @@
         {
             "kod": "uczelnia_nauka",
             "nazwa": "Uczelnie i instytuty",
-            "ogloszen": 68,
-            "zamawiajacych": 54
+            "ogloszen": 69,
+            "zamawiajacych": 55
         },
         {
             "kod": "ngo",
@@ -43,8 +43,8 @@
         {
             "kod": "szpital_zdrowie",
             "nazwa": "Ochrona zdrowia",
-            "ogloszen": 20,
-            "zamawiajacych": 16
+            "ogloszen": 21,
+            "zamawiajacych": 17
         },
         {
             "kod": "samorzad",
@@ -59,6 +59,12 @@
             "zamawiajacych": 12
         },
         {
+            "kod": "oswiata",
+            "nazwa": "Oświata",
+            "ogloszen": 5,
+            "zamawiajacych": 4
+        },
+        {
             "kod": "sluzby_wojsko",
             "nazwa": "Służby i wojsko",
             "ogloszen": 5,
@@ -71,12 +77,6 @@
             "zamawiajacych": 5
         },
         {
-            "kod": "oswiata",
-            "nazwa": "Oświata",
-            "ogloszen": 5,
-            "zamawiajacych": 4
-        },
-        {
             "kod": "spolka_komunalna",
             "nazwa": "Spółki komunalne",
             "ogloszen": 1,
@@ -87,7 +87,7 @@
         {
             "kod": "wdrozenie_ai",
             "nazwa": "Wdrożenie systemu AI",
-            "ogloszen": 122
+            "ogloszen": 123
         },
         {
             "kod": "badania_rd",
@@ -112,7 +112,7 @@
         {
             "kod": "uslugi_it",
             "nazwa": "Usługi IT bez AI",
-            "ogloszen": 12
+            "ogloszen": 13
         },
         {
             "kod": "inne",
@@ -254,8 +254,8 @@
             "ogloszen": 9
         },
         {
-            "tydzien_od": "2026-12-29",
-            "ogloszen": 1
+            "tydzien_od": "2026-12-28",
+            "ogloszen": 3
         }
     ],
     "slowniki": {
