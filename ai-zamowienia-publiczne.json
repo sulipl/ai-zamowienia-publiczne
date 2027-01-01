@@ -10,28 +10,28 @@
     ],
     "okres": {
         "od": "2026-05-12",
-        "do": "2026-12-30"
+        "do": "2026-12-31"
     },
-    "aktualizacja": "2026-12-31",
+    "aktualizacja": "2027-01-01",
     "liczby": {
-        "ogloszen_przeanalizowanych": 5439,
-        "ogloszen_sklasyfikowanych": 5439,
-        "ogloszen_dotyczacych_ai": 349,
+        "ogloszen_przeanalizowanych": 5460,
+        "ogloszen_sklasyfikowanych": 5460,
+        "ogloszen_dotyczacych_ai": 352,
         "udzial_ai_proc": 6.4,
-        "ogloszen_sektor_publiczny": 129,
-        "roznych_zamawiajacych": 242
+        "ogloszen_sektor_publiczny": 130,
+        "roznych_zamawiajacych": 243
     },
     "wg_sektora": [
         {
             "kod": "firma_prywatna",
             "nazwa": "Firmy prywatne",
-            "ogloszen": 192,
-            "zamawiajacych": 120
+            "ogloszen": 194,
+            "zamawiajacych": 121
         },
         {
             "kod": "uczelnia_nauka",
             "nazwa": "Uczelnie i instytuty",
-            "ogloszen": 69,
+            "ogloszen": 70,
             "zamawiajacych": 55
         },
         {
@@ -92,12 +92,12 @@
         {
             "kod": "badania_rd",
             "nazwa": "Badania i rozwój",
-            "ogloszen": 73
+            "ogloszen": 74
         },
         {
             "kod": "szkolenie",
             "nazwa": "Szkolenia",
-            "ogloszen": 65
+            "ogloszen": 66
         },
         {
             "kod": "sprzet_it",
@@ -112,7 +112,7 @@
         {
             "kod": "uslugi_it",
             "nazwa": "Usługi IT bez AI",
-            "ogloszen": 13
+            "ogloszen": 14
         },
         {
             "kod": "inne",
@@ -255,7 +255,7 @@
         },
         {
             "tydzien_od": "2026-12-28",
-            "ogloszen": 3
+            "ogloszen": 6
         }
     ],
     "slowniki": {
